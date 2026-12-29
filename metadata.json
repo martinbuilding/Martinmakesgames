@@ -1,0 +1,6 @@
+{
+  "name": "Kitchen Clue Caper",
+  "description": "A daily bilingual culinary logic-grid mystery game. Read the clues, eliminate suspects, and unlock the dish as it was meant to be cooked.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

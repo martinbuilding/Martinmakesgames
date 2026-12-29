@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Noto Sans SC", "Noto Sans JP", "Noto Sans Arabic", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", "Noto Sans JP", "Noto Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Kitchen Clue cozy paper palette matching user's screenshots */
+  --color-cream: #fdf8ec;
+  --color-cream-deep: #f2ead7;
+  --color-card: #fffefa;
+  --color-ink: #2f2117;
+  --color-ink-muted: #6a5646;
+  --color-line: #dfd4be;
+
+  --color-tomato: #dc4433;
+  --color-tomato-dark: #b93324;
+  --color-gold: #f1d06d;
+  --color-gold-soft: #f5eedb;
+  --color-mint: #a7f0ba;
+  --color-mint-ink: #1a7a3e;
+  --color-blush: #fbd0d0;
+  --color-blush-ink: #c93329;
+}
+
+@layer base {
+  html, body {
+    overflow-x: clip;
+    max-width: 100%;
+    overscroll-behavior-x: none;
+    touch-action: manipulation;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Subtle warm dot-grid paper backdrop matching the user's screenshots */
+.paper-dots {
+  background-color: #fdf8ec;
+  background-image: radial-gradient(rgba(168, 142, 104, 0.22) 1.25px, transparent 1.25px);
+  background-size: 18px 18px;
+}
+
+.cover-backdrop {
+  background-color: #fdf8ec;
+  background-image:
+    radial-gradient(rgba(168, 142, 104, 0.2) 1.25px, transparent 1.25px),
+    radial-gradient(circle at 20% 18%, rgba(241, 208, 109, 0.26) 0%, transparent 45%),
+    radial-gradient(circle at 84% 82%, rgba(167, 240, 186, 0.26) 0%, transparent 45%);
+  background-size: 18px 18px, 100% 100%, 100% 100%;
+}
+
+/* Tactile cozy card border & offset lip matching original Kitchen Clue */
+.clue-card {
+  background-color: #fffefa;
+  border: 2px solid #2f2117;
+  box-shadow: 0 3px 0 0 #2f2117;
+}
+
+.clue-btn {
+  border: 2px solid #2f2117;
+  box-shadow: 0 2px 0 0 #2f2117;
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease;
+}
+
+.clue-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 0 0 0 #2f2117;
+}
+
+.warm-shadow {
+  box-shadow: 0 3px 0 0 #2f2117;
+}
+
+.vertical-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.grid-cell-mark-enter {
+  animation: markPop 150ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes markPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.panel-enter {
+  animation: panelFade 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes panelFade {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.shake-once {
+  animation: subtleShake 300ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes subtleShake {
+  10%, 90% { transform: translateX(-2px); }
+  20%, 80% { transform: translateX(3px); }
+  30%, 50%, 70% { transform: translateX(-3px); }
+  40%, 60% { transform: translateX(3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grid-cell-mark-enter,
+  .panel-enter,
+  .shake-once {
+    animation: none !important;
+    transition: none !important;
+  }
+}

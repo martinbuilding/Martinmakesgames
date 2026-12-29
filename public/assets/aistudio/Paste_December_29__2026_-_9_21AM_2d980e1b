@@ -1,0 +1,1342 @@
+[
+  {
+    "date": "2026-12-28",
+    "title": "The Sabotaged Soufflé",
+    "story": "Ten minutes before the critic's table was seated, Chef Laurent's prize soufflé collapsed into a sour, sunken puddle. Only three cooks were on the line. Each handled exactly one ingredient and worked exactly one station all evening. One of them spiked the batter.",
+    "suspects": [
+      "Margaux",
+      "Tobias",
+      "Imani"
+    ],
+    "ingredients": [
+      "Saffron",
+      "Chili",
+      "Vinegar"
+    ],
+    "stations": [
+      "Grill",
+      "Pantry",
+      "Pastry"
+    ],
+    "clues": [
+      "Margaux never left the Grill.",
+      "Whoever had the Saffron was working in the Pantry.",
+      "Tobias wasn't in the Pantry, and he can't stand Chili.",
+      "The saboteur was the one handling the Vinegar."
+    ],
+    "solution": {
+      "suspect": "Tobias",
+      "ingredient": "Vinegar",
+      "station": "Pastry"
+    },
+    "recipe": {
+      "name": "Midnight Cheese Soufflé",
+      "blurb": "The soufflé that should have reached the critic's table. Tall, golden and vinegar-free.",
+      "time": "40 min",
+      "serves": "2",
+      "ingredients": [
+        "30 g butter, plus extra for the dish",
+        "30 g plain flour",
+        "250 ml warm milk",
+        "100 g grated Gruyère",
+        "3 eggs, separated",
+        "Pinch of nutmeg, salt and pepper"
+      ],
+      "steps": [
+        "Heat the oven to 200°C and butter a soufflé dish generously.",
+        "Melt the butter, stir in the flour for a minute, then whisk in the milk until thick.",
+        "Off the heat, stir in the cheese, egg yolks and seasoning.",
+        "Whisk the egg whites to stiff peaks and fold them in gently, a third at a time.",
+        "Bake for 22–25 minutes until risen and golden. Serve at once, and do not open the oven early."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den saboterede soufflé",
+        "story": "Ti minutter før anmelderens bord blev sat, faldt kok Laurents prisvindende soufflé sammen til en sur, sunken pøl. Kun tre kokke stod på linjen. Hver af dem håndterede præcis én ingrediens og passede præcis én station hele aftenen. En af dem hældte noget i dejen.",
+        "ingredients": [
+          "Safran",
+          "Chili",
+          "Eddike"
+        ],
+        "stations": [
+          "Grill",
+          "Spisekammer",
+          "Konditori"
+        ],
+        "clues": [
+          "Margaux forlod aldrig grillen.",
+          "Den, der havde safranen, arbejdede i spisekammeret.",
+          "Tobias var ikke i spisekammeret, og han kan ikke fordrage chili.",
+          "Sabotøren var den, der håndterede eddiken."
+        ],
+        "recipe": {
+          "name": "Midnatssoufflé med ost",
+          "blurb": "Souffléen, der skulle have nået anmelderens bord. Høj, gylden og helt uden eddike.",
+          "time": "40 min",
+          "serves": "2",
+          "ingredients": [
+            "30 g smør, plus ekstra til formen",
+            "30 g hvedemel",
+            "2,5 dl lun mælk",
+            "100 g revet Gruyère",
+            "3 æg, delt",
+            "Et nip muskat, salt og peber"
+          ],
+          "steps": [
+            "Varm ovnen op til 200 °C, og smør en souffléform grundigt.",
+            "Smelt smørret, rør melet i et minuts tid, og pisk mælken i, til saucen er tyk.",
+            "Tag gryden af varmen, og rør ost, æggeblommer og krydderier i.",
+            "Pisk æggehviderne helt stive, og vend dem forsigtigt i, en tredjedel ad gangen.",
+            "Bag i 22–25 minutter, til souffléen er hævet og gylden. Servér straks, og åbn ikke ovnen undervejs."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "title": "The Curdled Sauce",
+    "story": "The house's famous velvet sauce went out to table nine split, bitter and utterly ruined. The pot was fine an hour earlier. Three cooks were on shift, each with one ingredient in hand and one station to mind. Someone tipped a little extra into the pot.",
+    "suspects": [
+      "Bruno",
+      "Celeste",
+      "Dmitri"
+    ],
+    "ingredients": [
+      "Truffle",
+      "Butter",
+      "Lemon"
+    ],
+    "stations": [
+      "Fryer",
+      "Sink",
+      "Oven"
+    ],
+    "clues": [
+      "Whoever worked the Oven was shaving the Truffle.",
+      "The Butter never left the Fryer.",
+      "Dmitri touched neither Truffle nor Lemon, and Bruno stayed away from the Oven.",
+      "The culprit was the cook working at the Sink."
+    ],
+    "solution": {
+      "suspect": "Bruno",
+      "ingredient": "Lemon",
+      "station": "Sink"
+    },
+    "recipe": {
+      "name": "Velvet Lemon Butter Sauce",
+      "blurb": "The sauce as it was meant to be: glossy, bright and never split.",
+      "time": "15 min",
+      "serves": "4",
+      "ingredients": [
+        "1 shallot, finely chopped",
+        "100 ml dry white wine",
+        "2 tbsp double cream",
+        "150 g cold butter, cubed",
+        "Juice of half a lemon",
+        "Salt and white pepper"
+      ],
+      "steps": [
+        "Simmer the shallot in the wine until only a couple of spoonfuls remain.",
+        "Stir in the cream and bring back to a gentle simmer.",
+        "Turn the heat to low and whisk in the butter, one cube at a time.",
+        "Finish with the lemon juice off the heat, then season.",
+        "Strain if you like it silky and serve straight away over fish or greens."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den skilte sauce",
+        "story": "Husets berømte fløjlssauce nåede bord ni skilt, bitter og fuldstændig ødelagt. En time tidligere var gryden helt fin. Tre kokke var på vagt, hver med én ingrediens i hånden og én station at passe. Nogen hældte lidt ekstra i gryden.",
+        "ingredients": [
+          "Trøffel",
+          "Smør",
+          "Citron"
+        ],
+        "stations": [
+          "Friture",
+          "Vask",
+          "Ovn"
+        ],
+        "clues": [
+          "Den, der passede ovnen, høvlede trøflen.",
+          "Smørret forlod aldrig frituren.",
+          "Dmitri rørte hverken trøffel eller citron, og Bruno holdt sig væk fra ovnen.",
+          "Den skyldige var kokken ved vasken."
+        ],
+        "recipe": {
+          "name": "Fløjlsblød citronsmørsauce",
+          "blurb": "Saucen, som den skulle være: blank, frisk og aldrig skilt.",
+          "time": "15 min",
+          "serves": "4",
+          "ingredients": [
+            "1 skalotteløg, finthakket",
+            "1 dl tør hvidvin",
+            "2 spsk piskefløde",
+            "150 g koldt smør i tern",
+            "Saft af en halv citron",
+            "Salt og hvid peber"
+          ],
+          "steps": [
+            "Lad skalotteløget simre i vinen, til der kun er et par skefulde tilbage.",
+            "Rør fløden i, og bring det igen til at simre svagt.",
+            "Skru ned for varmen, og pisk smørret i, én tern ad gangen.",
+            "Tag gryden af varmen, tilsæt citronsaften, og smag til.",
+            "Si saucen, hvis den skal være helt glat, og servér straks til fisk eller grønt."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "title": "The Ruined Birthday Cake",
+    "story": "The owner's birthday cake came out of the kitchen looking perfect and tasting dreadful. Three staff stayed late to finish it. Each of them used exactly one ingredient and kept to exactly one station. One of them made sure the first bite would be the last.",
+    "suspects": [
+      "Hana",
+      "Felix",
+      "Odette"
+    ],
+    "ingredients": [
+      "Salt",
+      "Honey",
+      "Garlic"
+    ],
+    "stations": [
+      "Bar",
+      "Freezer",
+      "Stove"
+    ],
+    "clues": [
+      "Either Felix had the Salt or Hana was by the Freezer, but not both.",
+      "Hana didn't have the Honey and wasn't by the Freezer.",
+      "Neither Hana nor Odette was at the Stove.",
+      "The culprit didn't have the Salt and wasn't at the Bar."
+    ],
+    "solution": {
+      "suspect": "Odette",
+      "ingredient": "Honey",
+      "station": "Freezer"
+    },
+    "recipe": {
+      "name": "Burnt Honey Birthday Cake",
+      "blurb": "A soft honey sponge with a deep caramel edge. The good kind of burnt.",
+      "time": "1 hr",
+      "serves": "8",
+      "ingredients": [
+        "170 g honey",
+        "150 g butter",
+        "100 g light brown sugar",
+        "2 eggs",
+        "200 g self-raising flour",
+        "Pinch of flaky salt"
+      ],
+      "steps": [
+        "Heat the oven to 170°C and line a 20 cm cake tin.",
+        "Cook the honey in a pan until it darkens and smells of caramel, about 3 minutes.",
+        "Stir in the butter and sugar until melted, then leave to cool for 10 minutes.",
+        "Beat in the eggs, then fold in the flour and salt.",
+        "Bake for 40–45 minutes. Cool in the tin and brush the top with a little warm honey."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den ødelagte fødselsdagskage",
+        "story": "Ejerens fødselsdagskage kom ud af køkkenet og så perfekt ud – og smagte rædselsfuldt. Tre ansatte blev sent for at gøre den færdig. Hver af dem brugte præcis én ingrediens og holdt sig til præcis én station. En af dem sørgede for, at den første bid også blev den sidste.",
+        "ingredients": [
+          "Salt",
+          "Honning",
+          "Hvidløg"
+        ],
+        "stations": [
+          "Bar",
+          "Fryser",
+          "Komfur"
+        ],
+        "clues": [
+          "Enten havde Felix saltet, eller også var Hana ved fryseren – men ikke begge dele.",
+          "Hana havde ikke honningen og var ikke ved fryseren.",
+          "Hverken Hana eller Odette var ved komfuret.",
+          "Den skyldige havde ikke saltet og var ikke ved baren."
+        ],
+        "recipe": {
+          "name": "Fødselsdagskage med brændt honning",
+          "blurb": "En blød honningkage med dyb karamelsmag. Den gode slags brændt.",
+          "time": "1 time",
+          "serves": "8",
+          "ingredients": [
+            "170 g honning",
+            "150 g smør",
+            "100 g lys farin",
+            "2 æg",
+            "200 g hvedemel med 2 tsk bagepulver",
+            "Et nip flagesalt"
+          ],
+          "steps": [
+            "Varm ovnen op til 170 °C, og beklæd en springform på 20 cm med bagepapir.",
+            "Kog honningen i en gryde, til den bliver mørk og dufter af karamel, cirka 3 minutter.",
+            "Rør smør og farin i, til det er smeltet, og lad det køle af i 10 minutter.",
+            "Pisk æggene i, og vend derefter mel og salt i.",
+            "Bag i 40–45 minutter. Lad kagen køle af i formen, og pensl toppen med lidt lun honning."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "title": "The Spoiled Midnight Toast",
+    "story": "At the stroke of midnight the whole dining room raised a glass of the house sparkling punch, and the whole dining room pulled the same face. Something sharp and yellow had been stirred into the bowl. Three staff were on duty for New Year's Eve, each with one ingredient and one station. One of them wanted the year to end badly.",
+    "suspects": [
+      "Ines",
+      "Rafael",
+      "Greta"
+    ],
+    "ingredients": [
+      "Pepper",
+      "Sugar",
+      "Mustard"
+    ],
+    "stations": [
+      "Cellar",
+      "Pass",
+      "Larder"
+    ],
+    "clues": [
+      "Ines wasn't in the Cellar, and neither was whoever had the Sugar.",
+      "Neither Ines nor Rafael had the Sugar.",
+      "Ines didn't have the Mustard and wasn't in the Larder.",
+      "The culprit wasn't Ines and wasn't in the Larder."
+    ],
+    "solution": {
+      "suspect": "Rafael",
+      "ingredient": "Mustard",
+      "station": "Cellar"
+    },
+    "recipe": {
+      "name": "Midnight Citrus Sparkling Punch",
+      "blurb": "The toast the guests should have had: bright, fizzy and entirely mustard-free.",
+      "time": "10 min",
+      "serves": "6",
+      "ingredients": [
+        "2 oranges, juiced",
+        "1 lemon, juiced",
+        "3 tbsp sugar",
+        "200 ml cold apple juice",
+        "750 ml chilled sparkling water or sparkling wine",
+        "Orange slices and ice, to serve"
+      ],
+      "steps": [
+        "Stir the orange juice, lemon juice and sugar in a large bowl until the sugar dissolves.",
+        "Add the apple juice and chill for at least 30 minutes if you have time.",
+        "Just before serving, add plenty of ice and the orange slices.",
+        "Pour in the sparkling water or wine slowly down the side of the bowl.",
+        "Stir once, gently, and ladle into glasses straight away."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den spolerede midnatsskål",
+        "story": "Præcis ved midnat hævede hele spisesalen et glas af husets boblende punch – og hele spisesalen skar den samme grimasse. Noget skarpt og gult var blevet rørt i bowlen. Tre ansatte var på arbejde nytårsaften, hver med én ingrediens og én station. En af dem ville have året til at slutte dårligt.",
+        "ingredients": [
+          "Peber",
+          "Sukker",
+          "Sennep"
+        ],
+        "stations": [
+          "Kælder",
+          "Pas",
+          "Spisekammer"
+        ],
+        "clues": [
+          "Ines var ikke i kælderen, og det var den, der havde sukkeret, heller ikke.",
+          "Hverken Ines eller Rafael havde sukkeret.",
+          "Ines havde ikke sennepen og var ikke i spisekammeret.",
+          "Den skyldige var ikke Ines og var ikke i spisekammeret."
+        ],
+        "recipe": {
+          "name": "Boblende midnatspunch med citrus",
+          "blurb": "Skålen, gæsterne skulle have haft: frisk, boblende og helt uden sennep.",
+          "time": "10 min",
+          "serves": "6",
+          "ingredients": [
+            "Saft af 2 appelsiner",
+            "Saft af 1 citron",
+            "3 spsk sukker",
+            "2 dl kold æblemost",
+            "7,5 dl kold danskvand eller mousserende vin",
+            "Appelsinskiver og is til servering"
+          ],
+          "steps": [
+            "Rør appelsinsaft, citronsaft og sukker sammen i en stor skål, til sukkeret er opløst.",
+            "Tilsæt æblemosten, og stil det koldt i mindst 30 minutter, hvis du har tid.",
+            "Kom masser af is og appelsinskiverne i lige før servering.",
+            "Hæld danskvandet eller vinen langsomt ned langs siden af skålen.",
+            "Rør forsigtigt én gang, og øs straks op i glas."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "title": "The Burning Brunch",
+    "story": "The New Year's Day pancake stack went out looking like a postcard. One bite later, the regular at table two was fanning his mouth and calling for water. Three cooks had dragged themselves in for the morning shift, each with one ingredient and one station. One of them slipped something fiery into the batter.",
+    "suspects": [
+      "Wren",
+      "Mateo",
+      "Solange"
+    ],
+    "ingredients": [
+      "Cinnamon",
+      "Coffee",
+      "Wasabi"
+    ],
+    "stations": [
+      "Griddle",
+      "Counter",
+      "Patio"
+    ],
+    "clues": [
+      "Solange didn't have the Wasabi and wasn't at the Griddle.",
+      "Solange wasn't behind the Counter, and neither was whoever had the Coffee.",
+      "Either Mateo had the Coffee or Wren was on the Patio, but not both.",
+      "The culprit wasn't Solange and didn't have the Coffee."
+    ],
+    "solution": {
+      "suspect": "Wren",
+      "ingredient": "Wasabi",
+      "station": "Counter"
+    },
+    "recipe": {
+      "name": "New Year Cinnamon Pancakes",
+      "blurb": "Fluffy, warm and gently spiced. The only heat comes from the pan.",
+      "time": "25 min",
+      "serves": "4",
+      "ingredients": [
+        "200 g plain flour",
+        "2 tsp baking powder",
+        "1 tsp ground cinnamon",
+        "1 tbsp sugar and a pinch of salt",
+        "1 egg",
+        "300 ml milk",
+        "Butter for the pan, maple syrup to serve"
+      ],
+      "steps": [
+        "Whisk the flour, baking powder, cinnamon, sugar and salt in a bowl.",
+        "Beat the egg into the milk, then stir into the dry mix until just combined. A few lumps are fine.",
+        "Rest the batter for 5 minutes while a pan heats over a medium flame.",
+        "Melt a little butter, drop in small ladles of batter and cook until bubbles appear, about 2 minutes.",
+        "Flip, cook for 1 minute more, and serve in a stack with maple syrup."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den brændende brunch",
+        "story": "Nytårsdagens pandekagestak blev båret ud og lignede et postkort. Én bid senere sad stamgæsten ved bord to og viftede sig om munden og råbte på vand. Tre kokke havde slæbt sig ind til morgenvagten, hver med én ingrediens og én station. En af dem listede noget brændende stærkt i dejen.",
+        "ingredients": [
+          "Kanel",
+          "Kaffe",
+          "Wasabi"
+        ],
+        "stations": [
+          "Stegeplade",
+          "Disk",
+          "Terrasse"
+        ],
+        "clues": [
+          "Solange havde ikke wasabien og var ikke ved stegepladen.",
+          "Solange var ikke bag disken, og det var den, der havde kaffen, heller ikke.",
+          "Enten havde Mateo kaffen, eller også var Wren på terrassen – men ikke begge dele.",
+          "Den skyldige var ikke Solange og havde ikke kaffen."
+        ],
+        "recipe": {
+          "name": "Nytårspandekager med kanel",
+          "blurb": "Luftige, lune og mildt krydrede. Den eneste varme kommer fra panden.",
+          "time": "25 min",
+          "serves": "4",
+          "ingredients": [
+            "200 g hvedemel",
+            "2 tsk bagepulver",
+            "1 tsk stødt kanel",
+            "1 spsk sukker og et nip salt",
+            "1 æg",
+            "3 dl mælk",
+            "Smør til panden og ahornsirup til servering"
+          ],
+          "steps": [
+            "Pisk mel, bagepulver, kanel, sukker og salt sammen i en skål.",
+            "Pisk ægget ud i mælken, og rør det i det tørre, til det lige er samlet. Et par klumper gør ikke noget.",
+            "Lad dejen hvile i 5 minutter, mens en pande bliver varm ved middel varme.",
+            "Smelt lidt smør, sæt små klatter dej på panden, og steg, til der kommer bobler, cirka 2 minutter.",
+            "Vend dem, steg 1 minut mere, og servér i en stak med ahornsirup."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "title": "The Muddied Broth",
+    "story": "The restaurant's clear golden broth takes six hours and has never once gone wrong. Tonight it reached the first bowl dark, cloudy and strangely bitter. Three cooks were on the evening shift, each with one ingredient and one station. One of them stirred in something that had no business being there.",
+    "suspects": [
+      "Anselm",
+      "Priya",
+      "Lucien"
+    ],
+    "ingredients": [
+      "Ginger",
+      "Anchovy",
+      "Cocoa"
+    ],
+    "stations": [
+      "Hob",
+      "Walk-in",
+      "Smoker"
+    ],
+    "clues": [
+      "Neither Priya nor Lucien had the Cocoa.",
+      "Either Priya had the Ginger or Lucien was in the Walk-in, but not both.",
+      "Priya didn't have the Ginger and wasn't at the Smoker.",
+      "The culprit wasn't Priya and wasn't in the Walk-in."
+    ],
+    "solution": {
+      "suspect": "Anselm",
+      "ingredient": "Cocoa",
+      "station": "Smoker"
+    },
+    "recipe": {
+      "name": "Golden Ginger Chicken Broth",
+      "blurb": "Clear, warming and deeply savoury. Exactly as it looked before someone meddled.",
+      "time": "1 hr 15 min",
+      "serves": "4",
+      "ingredients": [
+        "4 chicken thighs, bone in",
+        "40 g fresh ginger, sliced",
+        "4 spring onions, halved",
+        "2 garlic cloves, crushed",
+        "1.5 litres water",
+        "1 tbsp soy sauce, plus salt to taste",
+        "Cooked noodles and sliced spring onion, to serve"
+      ],
+      "steps": [
+        "Put the chicken, ginger, spring onions, garlic and water in a large pot.",
+        "Bring slowly to a bare simmer and skim off anything that rises to the top.",
+        "Simmer gently, uncovered, for 1 hour. Do not let it boil or the broth turns cloudy.",
+        "Lift out the chicken and shred the meat. Strain the broth and season with soy sauce and salt.",
+        "Pour over noodles and the shredded chicken, and finish with sliced spring onion."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den grumsede bouillon",
+        "story": "Restaurantens klare, gyldne bouillon tager seks timer og er aldrig nogensinde gået galt. I aften nåede den første skål bordet mørk, uklar og mærkeligt bitter. Tre kokke var på aftenvagten, hver med én ingrediens og én station. En af dem rørte noget i, som bestemt ikke hørte hjemme der.",
+        "ingredients": [
+          "Ingefær",
+          "Ansjos",
+          "Kakao"
+        ],
+        "stations": [
+          "Kogeplade",
+          "Kølerum",
+          "Røgeovn"
+        ],
+        "clues": [
+          "Hverken Priya eller Lucien havde kakaoen.",
+          "Enten havde Priya ingefæren, eller også var Lucien i kølerummet – men ikke begge dele.",
+          "Priya havde ikke ingefæren og var ikke ved røgeovnen.",
+          "Den skyldige var ikke Priya og var ikke i kølerummet."
+        ],
+        "recipe": {
+          "name": "Gylden hønsebouillon med ingefær",
+          "blurb": "Klar, varmende og fuld af smag. Præcis som den så ud, før nogen blandede sig.",
+          "time": "1 t 15 min",
+          "serves": "4",
+          "ingredients": [
+            "4 kyllingeoverlår med ben",
+            "40 g frisk ingefær i skiver",
+            "4 forårsløg, halveret",
+            "2 fed hvidløg, knust",
+            "1,5 liter vand",
+            "1 spsk sojasauce, plus salt efter smag",
+            "Kogte nudler og forårsløg i skiver til servering"
+          ],
+          "steps": [
+            "Kom kylling, ingefær, forårsløg, hvidløg og vand i en stor gryde.",
+            "Bring det langsomt til at simre ganske svagt, og skum alt det af, der stiger op.",
+            "Lad det simre roligt uden låg i 1 time. Lad det ikke koge, for så bliver bouillonen uklar.",
+            "Tag kyllingen op, og pil kødet fra. Si bouillonen, og smag til med sojasauce og salt.",
+            "Hæld bouillonen over nudler og kylling, og slut af med forårsløg."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-03",
+    "title": "The Salty Custard Tart",
+    "story": "The Sunday custard tart is the reason half the neighbourhood books a table. This week the first slice came back untouched, with a note that read 'tastes like soup'. Three cooks shared the afternoon shift, each with one ingredient and one station. One of them seasoned the custard with something savoury.",
+    "suspects": [
+      "Beatrix",
+      "Kenji",
+      "Olu"
+    ],
+    "ingredients": [
+      "Basil",
+      "Vanilla",
+      "Miso"
+    ],
+    "stations": [
+      "Broiler",
+      "Mixer",
+      "Trolley"
+    ],
+    "clues": [
+      "Olu didn't have the Miso and wasn't at the Mixer.",
+      "Either Kenji had the Basil or Olu was at the Trolley, but not both.",
+      "Neither Beatrix nor Olu was at the Trolley.",
+      "The culprit didn't have the Vanilla and wasn't at the Trolley."
+    ],
+    "solution": {
+      "suspect": "Beatrix",
+      "ingredient": "Miso",
+      "station": "Mixer"
+    },
+    "recipe": {
+      "name": "Sunday Vanilla Custard Tart",
+      "blurb": "Wobbly, sweet and scented with vanilla. Not a trace of soup.",
+      "time": "1 hr 10 min",
+      "serves": "8",
+      "ingredients": [
+        "1 sheet ready-rolled shortcrust pastry",
+        "4 egg yolks",
+        "60 g sugar",
+        "300 ml double cream",
+        "150 ml milk",
+        "1 tsp vanilla extract",
+        "Freshly grated nutmeg"
+      ],
+      "steps": [
+        "Heat the oven to 190°C. Line a 20 cm tart tin with the pastry, prick the base and chill for 15 minutes.",
+        "Line with baking paper and baking beans, bake for 15 minutes, then remove the beans and bake 5 minutes more.",
+        "Turn the oven down to 150°C. Warm the cream, milk and vanilla until just steaming.",
+        "Whisk the yolks and sugar, then slowly pour in the warm cream while whisking. Strain into the pastry case.",
+        "Grate nutmeg over the top and bake for 30–35 minutes until set with a slight wobble. Cool completely before slicing."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den salte cremetærte",
+        "story": "Søndagens cremetærte er grunden til, at halvdelen af kvarteret bestiller bord. I denne uge kom det første stykke urørt tilbage med en seddel, hvor der stod 'smager af suppe'. Tre kokke delte eftermiddagsvagten, hver med én ingrediens og én station. En af dem krydrede cremen med noget salt og kraftigt.",
+        "ingredients": [
+          "Basilikum",
+          "Vanilje",
+          "Miso"
+        ],
+        "stations": [
+          "Grill",
+          "Røremaskine",
+          "Rullebord"
+        ],
+        "clues": [
+          "Olu havde ikke misoen og var ikke ved røremaskinen.",
+          "Enten havde Kenji basilikummet, eller også var Olu ved rullebordet – men ikke begge dele.",
+          "Hverken Beatrix eller Olu var ved rullebordet.",
+          "Den skyldige havde ikke vaniljen og var ikke ved rullebordet."
+        ],
+        "recipe": {
+          "name": "Søndagens cremetærte med vanilje",
+          "blurb": "Blævrende, sød og duftende af vanilje. Ikke et spor af suppe.",
+          "time": "1 t 10 min",
+          "serves": "8",
+          "ingredients": [
+            "1 rulle færdig mørdej",
+            "4 æggeblommer",
+            "60 g sukker",
+            "3 dl piskefløde",
+            "1,5 dl mælk",
+            "1 tsk vaniljeekstrakt",
+            "Friskrevet muskatnød"
+          ],
+          "steps": [
+            "Varm ovnen op til 190 °C. Beklæd en tærteform på 20 cm med dejen, prik bunden, og stil den koldt i 15 minutter.",
+            "Læg bagepapir og bagebønner i, bag i 15 minutter, fjern bønnerne, og bag 5 minutter mere.",
+            "Skru ovnen ned til 150 °C. Varm fløde, mælk og vanilje, til det lige damper.",
+            "Pisk blommer og sukker sammen, og hæld den lune fløde langsomt i under piskning. Si cremen ned i tærtebunden.",
+            "Riv muskatnød over, og bag i 30–35 minutter, til cremen er sat, men stadig blævrer lidt. Lad tærten køle helt af, før den skæres."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-04",
+    "title": "The Fishy Hot Chocolate",
+    "story": "On the coldest night of the year, the café's famous hot chocolate went out steaming, and came straight back. Every cup smelled faintly of the harbour. Three staff were closing up, each with exactly one ingredient and exactly one station. One of them dropped something from the sea into the pot.",
+    "suspects": [
+      "Nadia",
+      "Viggo",
+      "Carmen"
+    ],
+    "ingredients": [
+      "Cardamom",
+      "Sardine",
+      "Marshmallow"
+    ],
+    "stations": [
+      "Kettle",
+      "Hatch",
+      "Scullery"
+    ],
+    "clues": [
+      "If Nadia was at the Kettle, then Viggo had the Sardine.",
+      "Nadia didn't have the Marshmallow and wasn't at the Hatch.",
+      "Neither Nadia nor Carmen was in the Scullery.",
+      "The culprit wasn't Nadia and didn't have the Marshmallow."
+    ],
+    "solution": {
+      "suspect": "Viggo",
+      "ingredient": "Sardine",
+      "station": "Scullery"
+    },
+    "recipe": {
+      "name": "Cardamom Hot Chocolate",
+      "blurb": "Thick, dark and warming. Nothing in it has ever swum.",
+      "time": "10 min",
+      "serves": "2",
+      "ingredients": [
+        "400 ml whole milk",
+        "100 g dark chocolate, chopped",
+        "1 tbsp cocoa powder",
+        "1 tbsp sugar",
+        "3 cardamom pods, lightly crushed",
+        "Marshmallows, to serve"
+      ],
+      "steps": [
+        "Warm the milk with the cardamom pods until just steaming, then leave for 5 minutes.",
+        "Lift out the pods and whisk in the cocoa and sugar.",
+        "Add the chocolate and stir over a low heat until melted and glossy.",
+        "Whisk hard for a few seconds to make it frothy.",
+        "Pour into two mugs and top with marshmallows."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den fiskede varme kakao",
+        "story": "På årets koldeste aften blev caféens berømte varme kakao båret dampende ud – og kom lige tilbage igen. Hver eneste kop duftede svagt af havn. Tre ansatte var ved at lukke, hver med præcis én ingrediens og præcis én station. En af dem smed noget fra havet i gryden.",
+        "ingredients": [
+          "Kardemomme",
+          "Sardin",
+          "Skumfidus"
+        ],
+        "stations": [
+          "Kedel",
+          "Luge",
+          "Opvask"
+        ],
+        "clues": [
+          "Hvis Nadia var ved kedlen, så havde Viggo sardinen.",
+          "Nadia havde ikke skumfidusen og var ikke ved lugen.",
+          "Hverken Nadia eller Carmen var i opvasken.",
+          "Den skyldige var ikke Nadia og havde ikke skumfidusen."
+        ],
+        "recipe": {
+          "name": "Varm kakao med kardemomme",
+          "blurb": "Tyk, mørk og varmende. Intet i den har nogensinde svømmet.",
+          "time": "10 min",
+          "serves": "2",
+          "ingredients": [
+            "4 dl sødmælk",
+            "100 g mørk chokolade, hakket",
+            "1 spsk kakaopulver",
+            "1 spsk sukker",
+            "3 kardemommekapsler, let knuste",
+            "Skumfiduser til servering"
+          ],
+          "steps": [
+            "Varm mælken med kardemommekapslerne, til den lige damper, og lad den trække i 5 minutter.",
+            "Tag kapslerne op, og pisk kakao og sukker i.",
+            "Tilsæt chokoladen, og rør ved svag varme, til den er smeltet og blank.",
+            "Pisk kraftigt et par sekunder, så kakaoen skummer.",
+            "Hæld i to krus, og top med skumfiduser."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-05",
+    "title": "The Soapy Salad",
+    "story": "The lunchtime salad looked as fresh as ever, but the first guest put down her fork and asked, very politely, whether the chef had washed it with hand soap. Three cooks prepared the lunch service, each with exactly one ingredient and exactly one station. One of them scattered something far too perfumed over the bowl.",
+    "suspects": [
+      "Elodie",
+      "Marcus",
+      "Yuki"
+    ],
+    "ingredients": [
+      "Olives",
+      "Feta",
+      "Lavender"
+    ],
+    "stations": [
+      "Garden",
+      "Fridge",
+      "Board"
+    ],
+    "clues": [
+      "Elodie wasn't in the Garden, and neither was whoever had the Feta.",
+      "Either Yuki had the Lavender or Elodie was at the Fridge, but not both.",
+      "Elodie didn't have the Feta and wasn't at the Fridge.",
+      "The culprit wasn't Marcus and wasn't at the Board."
+    ],
+    "solution": {
+      "suspect": "Yuki",
+      "ingredient": "Lavender",
+      "station": "Garden"
+    },
+    "recipe": {
+      "name": "Proper Greek Salad",
+      "blurb": "Crisp, salty and sunny. It tastes of summer, not of the bathroom.",
+      "time": "15 min",
+      "serves": "4",
+      "ingredients": [
+        "4 ripe tomatoes, cut into wedges",
+        "1 cucumber, in thick half-moons",
+        "1 small red onion, thinly sliced",
+        "100 g black olives",
+        "200 g feta, in one slab",
+        "3 tbsp olive oil and 1 tbsp red wine vinegar",
+        "1 tsp dried oregano"
+      ],
+      "steps": [
+        "Put the tomatoes, cucumber and onion in a wide bowl and season with a little salt.",
+        "Add the olives and toss with the oil and vinegar.",
+        "Lay the feta on top in one piece.",
+        "Sprinkle with the oregano and a little more oil.",
+        "Leave for 5 minutes so the juices mingle, then serve with bread."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den sæbesmagende salat",
+        "story": "Frokostsalaten så lige så frisk ud som altid, men den første gæst lagde gaflen fra sig og spurgte meget høfligt, om kokken havde vasket den i håndsæbe. Tre kokke stod for frokosten, hver med præcis én ingrediens og præcis én station. En af dem drysede noget alt for parfumeret over skålen.",
+        "ingredients": [
+          "Oliven",
+          "Feta",
+          "Lavendel"
+        ],
+        "stations": [
+          "Have",
+          "Køleskab",
+          "Skærebræt"
+        ],
+        "clues": [
+          "Elodie var ikke i haven, og det var den, der havde fetaen, heller ikke.",
+          "Enten havde Yuki lavendlen, eller også var Elodie ved køleskabet – men ikke begge dele.",
+          "Elodie havde ikke fetaen og var ikke ved køleskabet.",
+          "Den skyldige var ikke Marcus og var ikke ved skærebrættet."
+        ],
+        "recipe": {
+          "name": "Rigtig græsk salat",
+          "blurb": "Sprød, salt og solrig. Den smager af sommer, ikke af badeværelse.",
+          "time": "15 min",
+          "serves": "4",
+          "ingredients": [
+            "4 modne tomater i både",
+            "1 agurk i tykke halve skiver",
+            "1 lille rødløg i tynde skiver",
+            "100 g sorte oliven",
+            "200 g feta i ét stykke",
+            "3 spsk olivenolie og 1 spsk rødvinseddike",
+            "1 tsk tørret oregano"
+          ],
+          "steps": [
+            "Kom tomater, agurk og løg i en bred skål, og drys med lidt salt.",
+            "Tilsæt oliven, og vend det hele med olie og eddike.",
+            "Læg fetaen ovenpå i ét stykke.",
+            "Drys med oregano og lidt mere olie.",
+            "Lad salaten stå i 5 minutter, så saften blander sig, og servér med brød."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-06",
+    "title": "The Minty Gravy",
+    "story": "The roast was perfect and the potatoes were golden, but the gravy tasted exactly like toothpaste. The head chef has not spoken since. Three cooks worked the roast dinner, each with exactly one ingredient and exactly one station. One of them stirred something much too fresh into the gravy boat.",
+    "suspects": [
+      "Rosalind",
+      "Emeka",
+      "Stellan"
+    ],
+    "ingredients": [
+      "Thyme",
+      "Onion",
+      "Mint"
+    ],
+    "stations": [
+      "Rotisserie",
+      "Carvery",
+      "Storeroom"
+    ],
+    "clues": [
+      "If Rosalind was at the Rotisserie, then Emeka had the Mint.",
+      "Rosalind wasn't at the Carvery, and neither was whoever had the Mint.",
+      "Rosalind didn't have the Onion and wasn't in the Storeroom.",
+      "The culprit didn't have the Onion and wasn't at the Rotisserie."
+    ],
+    "solution": {
+      "suspect": "Emeka",
+      "ingredient": "Mint",
+      "station": "Storeroom"
+    },
+    "recipe": {
+      "name": "Onion and Thyme Gravy",
+      "blurb": "Dark, glossy and savoury. It will not freshen your breath.",
+      "time": "30 min",
+      "serves": "6",
+      "ingredients": [
+        "2 onions, thinly sliced",
+        "25 g butter",
+        "4 sprigs of thyme",
+        "1 tbsp plain flour",
+        "500 ml beef or vegetable stock",
+        "1 tsp Worcestershire sauce"
+      ],
+      "steps": [
+        "Cook the onions slowly in the butter for 15 minutes until soft and deep golden.",
+        "Add the thyme and stir in the flour for a minute.",
+        "Pour in the stock a little at a time, stirring so no lumps form.",
+        "Simmer for 10 minutes until it coats the back of a spoon.",
+        "Add the Worcestershire sauce, season, and lift out the thyme stalks before serving."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den myntefriske sovs",
+        "story": "Stegen var perfekt, og kartoflerne var gyldne, men sovsen smagte præcis som tandpasta. Køkkenchefen har ikke sagt et ord siden. Tre kokke stod for stegemiddagen, hver med præcis én ingrediens og præcis én station. En af dem rørte noget alt for friskt i sovseskålen.",
+        "ingredients": [
+          "Timian",
+          "Løg",
+          "Mynte"
+        ],
+        "stations": [
+          "Grillspyd",
+          "Trancherbord",
+          "Lager"
+        ],
+        "clues": [
+          "Hvis Rosalind var ved grillspyddet, så havde Emeka mynten.",
+          "Rosalind var ikke ved trancherbordet, og det var den, der havde mynten, heller ikke.",
+          "Rosalind havde ikke løget og var ikke på lageret.",
+          "Den skyldige havde ikke løget og var ikke ved grillspyddet."
+        ],
+        "recipe": {
+          "name": "Løgsovs med timian",
+          "blurb": "Mørk, blank og kraftig. Den giver ikke frisk ånde.",
+          "time": "30 min",
+          "serves": "6",
+          "ingredients": [
+            "2 løg i tynde skiver",
+            "25 g smør",
+            "4 kviste timian",
+            "1 spsk hvedemel",
+            "5 dl okse- eller grøntsagsbouillon",
+            "1 tsk Worcestershiresauce"
+          ],
+          "steps": [
+            "Steg løgene langsomt i smørret i 15 minutter, til de er bløde og mørkt gyldne.",
+            "Tilsæt timian, og rør melet i et minuts tid.",
+            "Hæld bouillonen i lidt ad gangen under omrøring, så der ikke kommer klumper.",
+            "Lad sovsen simre i 10 minutter, til den lægger sig på bagsiden af en ske.",
+            "Tilsæt Worcestershiresauce, smag til, og tag timiankvistene op før servering."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-07",
+    "title": "The Smoky Sorbet",
+    "story": "The pink sorbet was meant to cool everyone down after the main course. Instead it tasted like a campfire, and the pastry chef went home in tears. Three people worked the dessert corner, each with exactly one ingredient and exactly one station. One of them shook something red and smoky into the mix.",
+    "suspects": [
+      "Ottilie",
+      "Jarrah",
+      "Benedikt"
+    ],
+    "ingredients": [
+      "Raspberries",
+      "Lime",
+      "Paprika"
+    ],
+    "stations": [
+      "Churn",
+      "Blender",
+      "Window"
+    ],
+    "clues": [
+      "Either Jarrah had the Lime or Ottilie was at the Blender, but not both.",
+      "Benedikt didn't have the Paprika and wasn't at the Window.",
+      "Neither Ottilie nor Benedikt had the Raspberries.",
+      "The culprit wasn't Benedikt and wasn't at the Window."
+    ],
+    "solution": {
+      "suspect": "Ottilie",
+      "ingredient": "Paprika",
+      "station": "Blender"
+    },
+    "recipe": {
+      "name": "Raspberry and Lime Sorbet",
+      "blurb": "Sharp, bright and icy cold. No smoke without fire, and there is neither here.",
+      "time": "15 min, plus freezing",
+      "serves": "6",
+      "ingredients": [
+        "500 g frozen raspberries",
+        "150 g sugar",
+        "150 ml water",
+        "Juice of 2 limes",
+        "Zest of 1 lime"
+      ],
+      "steps": [
+        "Heat the sugar and water until the sugar dissolves, then let the syrup cool.",
+        "Blend the raspberries with the syrup, lime juice and zest until smooth.",
+        "Push the mixture through a sieve to remove the seeds.",
+        "Freeze in a shallow tub for 4 hours, stirring with a fork every hour.",
+        "Leave out for 5 minutes before scooping."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den røgede sorbet",
+        "story": "Den lyserøde sorbet skulle køle alle ned efter hovedretten. I stedet smagte den af lejrbål, og konditoren gik grædende hjem. Tre personer arbejdede i desserthjørnet, hver med præcis én ingrediens og præcis én station. En af dem rystede noget rødt og røget i blandingen.",
+        "ingredients": [
+          "Hindbær",
+          "Lime",
+          "Paprika"
+        ],
+        "stations": [
+          "Ismaskine",
+          "Blender",
+          "Vindue"
+        ],
+        "clues": [
+          "Enten havde Jarrah limen, eller også var Ottilie ved blenderen – men ikke begge dele.",
+          "Benedikt havde ikke paprikaen og var ikke ved vinduet.",
+          "Hverken Ottilie eller Benedikt havde hindbærrene.",
+          "Den skyldige var ikke Benedikt og var ikke ved vinduet."
+        ],
+        "recipe": {
+          "name": "Sorbet med hindbær og lime",
+          "blurb": "Syrlig, frisk og iskold. Ingen røg uden ild – og her er ingen af delene.",
+          "time": "15 min plus frysetid",
+          "serves": "6",
+          "ingredients": [
+            "500 g frosne hindbær",
+            "150 g sukker",
+            "1,5 dl vand",
+            "Saft af 2 limefrugter",
+            "Skal af 1 limefrugt"
+          ],
+          "steps": [
+            "Varm sukker og vand op, til sukkeret er opløst, og lad lagen køle af.",
+            "Blend hindbærrene med lagen, limesaft og limeskal, til massen er glat.",
+            "Pres massen gennem en si for at fjerne kernerne.",
+            "Frys den i en flad bøtte i 4 timer, og rør i den med en gaffel hver time.",
+            "Lad sorbeten stå fremme i 5 minutter, før du former kugler."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-08",
+    "title": "The Sticky Pizza",
+    "story": "Friday is pizza night, and table six ordered the classic. What arrived was sweet, sticky and tasted of breakfast toast. Three people ran the pizzeria that evening, each with exactly one ingredient and exactly one station. One of them spread something orange under the cheese.",
+    "suspects": [
+      "Gianna",
+      "Tariq",
+      "Linnea"
+    ],
+    "ingredients": [
+      "Oregano",
+      "Tomato",
+      "Marmalade"
+    ],
+    "stations": [
+      "Bench",
+      "Hearth",
+      "Till"
+    ],
+    "clues": [
+      "Tariq wasn't at the Hearth, and neither was whoever had the Marmalade.",
+      "Either Gianna had the Tomato or Linnea was at the Till, but not both.",
+      "Neither Tariq nor Linnea was at the Bench.",
+      "The culprit wasn't Linnea and wasn't at the Bench."
+    ],
+    "solution": {
+      "suspect": "Tariq",
+      "ingredient": "Marmalade",
+      "station": "Till"
+    },
+    "recipe": {
+      "name": "Friday Night Margherita",
+      "blurb": "Thin, blistered and simple. The only thing spread on it is tomato.",
+      "time": "30 min, plus rising",
+      "serves": "2",
+      "ingredients": [
+        "250 g strong white flour",
+        "1 tsp dried yeast and 1 tsp salt",
+        "160 ml warm water",
+        "150 g crushed tomatoes",
+        "1 ball of mozzarella, torn",
+        "1 tsp dried oregano",
+        "Olive oil and fresh basil"
+      ],
+      "steps": [
+        "Mix the flour, yeast, salt and water, knead for 8 minutes, then leave to rise for 1 hour.",
+        "Heat the oven as hot as it goes, with a baking tray inside.",
+        "Divide the dough in two and stretch each piece into a thin round.",
+        "Spread with the tomatoes, then add the mozzarella, oregano and a little oil.",
+        "Slide onto the hot tray and bake for 8–10 minutes. Finish with fresh basil."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den klistrede pizza",
+        "story": "Fredag er pizzaaften, og bord seks bestilte klassikeren. Det, der kom ind, var sødt, klistret og smagte af ristet morgenbrød. Tre personer drev pizzeriaet den aften, hver med præcis én ingrediens og præcis én station. En af dem smurte noget orange ud under osten.",
+        "ingredients": [
+          "Oregano",
+          "Tomat",
+          "Marmelade"
+        ],
+        "stations": [
+          "Dejbord",
+          "Stenovn",
+          "Kasse"
+        ],
+        "clues": [
+          "Tariq var ikke ved stenovnen, og det var den, der havde marmeladen, heller ikke.",
+          "Enten havde Gianna tomaten, eller også var Linnea ved kassen – men ikke begge dele.",
+          "Hverken Tariq eller Linnea var ved dejbordet.",
+          "Den skyldige var ikke Linnea og var ikke ved dejbordet."
+        ],
+        "recipe": {
+          "name": "Fredagens margherita",
+          "blurb": "Tynd, sprød og enkel. Det eneste, der er smurt på den, er tomat.",
+          "time": "30 min plus hævetid",
+          "serves": "2",
+          "ingredients": [
+            "250 g pizzamel",
+            "1 tsk tørgær og 1 tsk salt",
+            "1,6 dl lunkent vand",
+            "150 g knuste tomater",
+            "1 kugle mozzarella, revet i stykker",
+            "1 tsk tørret oregano",
+            "Olivenolie og frisk basilikum"
+          ],
+          "steps": [
+            "Bland mel, gær, salt og vand, ælt i 8 minutter, og lad dejen hæve i 1 time.",
+            "Varm ovnen op, så højt den kan, med en bageplade i.",
+            "Del dejen i to, og stræk hvert stykke ud til en tynd rund bund.",
+            "Fordel tomaterne på bundene, og kom mozzarella, oregano og lidt olie på.",
+            "Skub pizzaerne over på den varme plade, og bag i 8–10 minutter. Slut af med frisk basilikum."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-09",
+    "title": "The Fizzing Soup",
+    "story": "Saturday's soup of the day arrived at the table gently bubbling, which would have been fine if it were still on the stove. It was sweet, it fizzed on the tongue, and one guest hiccuped for an hour. Three cooks were on the soup section, each with exactly one ingredient and exactly one station. One of them poured in something from a can.",
+    "suspects": [
+      "Aurelia",
+      "Koji",
+      "Brannock"
+    ],
+    "ingredients": [
+      "Leek",
+      "Potato",
+      "Soda"
+    ],
+    "stations": [
+      "Stockpot",
+      "Sieve",
+      "Lift"
+    ],
+    "clues": [
+      "Either Aurelia had the Leek or Koji was at the Stockpot, but not both.",
+      "Brannock wasn't at the Lift, and neither was whoever had the Potato.",
+      "Neither Aurelia nor Brannock had the Leek.",
+      "The culprit didn't have the Leek and wasn't at the Sieve."
+    ],
+    "solution": {
+      "suspect": "Aurelia",
+      "ingredient": "Soda",
+      "station": "Lift"
+    },
+    "recipe": {
+      "name": "Leek and Potato Soup",
+      "blurb": "Smooth, gentle and completely still.",
+      "time": "35 min",
+      "serves": "4",
+      "ingredients": [
+        "3 leeks, washed and sliced",
+        "2 floury potatoes, peeled and diced",
+        "30 g butter",
+        "1 litre vegetable stock",
+        "100 ml cream",
+        "Chives, salt and pepper"
+      ],
+      "steps": [
+        "Soften the leeks in the butter over a low heat for 10 minutes without colouring them.",
+        "Add the potatoes and stock and bring to a simmer.",
+        "Cook for 15 minutes until the potatoes fall apart.",
+        "Blend until smooth, then stir in the cream.",
+        "Season well and serve with snipped chives."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Den brusende suppe",
+        "story": "Lørdagens suppe kom ind på bordet og boblede stille, hvilket havde været helt fint, hvis den stadig stod på komfuret. Den var sød, den brusede på tungen, og en af gæsterne hikkede i en time. Tre kokke stod i suppeafdelingen, hver med præcis én ingrediens og præcis én station. En af dem hældte noget i fra en dåse.",
+        "ingredients": [
+          "Porre",
+          "Kartoffel",
+          "Sodavand"
+        ],
+        "stations": [
+          "Suppegryde",
+          "Si",
+          "Elevator"
+        ],
+        "clues": [
+          "Enten havde Aurelia porren, eller også var Koji ved suppegryden – men ikke begge dele.",
+          "Brannock var ikke ved elevatoren, og det var den, der havde kartoflen, heller ikke.",
+          "Hverken Aurelia eller Brannock havde porren.",
+          "Den skyldige havde ikke porren og var ikke ved sien."
+        ],
+        "recipe": {
+          "name": "Porre- og kartoffelsuppe",
+          "blurb": "Glat, mild og helt uden brus.",
+          "time": "35 min",
+          "serves": "4",
+          "ingredients": [
+            "3 porrer, skyllet og skåret i skiver",
+            "2 melede kartofler, skrællet og skåret i tern",
+            "30 g smør",
+            "1 liter grøntsagsbouillon",
+            "1 dl fløde",
+            "Purløg, salt og peber"
+          ],
+          "steps": [
+            "Svits porrerne i smørret ved svag varme i 10 minutter, uden at de tager farve.",
+            "Tilsæt kartofler og bouillon, og bring det til at simre.",
+            "Kog i 15 minutter, til kartoflerne falder fra hinanden.",
+            "Blend suppen glat, og rør fløden i.",
+            "Smag godt til, og servér med klippet purløg."
+          ]
+        }
+      }
+    }
+  },
+  {
+    "date": "2027-01-10",
+    "title": "The Liquorice Lasagne",
+    "story": "The Sunday lasagne came out bubbling and golden, and for one happy moment everything was fine. Then the white sauce turned out to be grey, salty and unmistakably sweet-shop. Three people cooked that afternoon, each with exactly one ingredient and exactly one station. One of them melted something black into the sauce.",
+    "suspects": [
+      "Signe",
+      "Paolo",
+      "Thandi"
+    ],
+    "ingredients": [
+      "Parmesan",
+      "Nutmeg",
+      "Liquorice"
+    ],
+    "stations": [
+      "Roller",
+      "Saucepan",
+      "Cloakroom"
+    ],
+    "clues": [
+      "Paolo wasn't at the Saucepan, and neither was whoever had the Parmesan.",
+      "Paolo didn't have the Parmesan and wasn't at the Roller.",
+      "Either Thandi had the Nutmeg or Signe was in the Cloakroom, but not both.",
+      "The culprit wasn't Thandi and wasn't at the Roller."
+    ],
+    "solution": {
+      "suspect": "Paolo",
+      "ingredient": "Liquorice",
+      "station": "Cloakroom"
+    },
+    "recipe": {
+      "name": "Sunday Lasagne",
+      "blurb": "Rich, creamy and layered with care. The sweets stay in the jar.",
+      "time": "1 hr 20 min",
+      "serves": "6",
+      "ingredients": [
+        "500 g minced beef",
+        "1 onion and 2 garlic cloves, chopped",
+        "700 g tomato passata",
+        "50 g butter and 50 g plain flour",
+        "600 ml milk and a pinch of nutmeg",
+        "9 lasagne sheets",
+        "60 g grated Parmesan"
+      ],
+      "steps": [
+        "Brown the mince with the onion and garlic, add the passata and simmer for 25 minutes.",
+        "Melt the butter, stir in the flour, then whisk in the milk until thick. Season with nutmeg.",
+        "Heat the oven to 190°C.",
+        "Layer meat sauce, pasta and white sauce in a dish three times, ending with white sauce and the Parmesan.",
+        "Bake for 35 minutes until golden, then rest for 10 minutes before cutting."
+      ]
+    },
+    "translations": {
+      "da": {
+        "title": "Lakridslasagnen",
+        "story": "Søndagens lasagne kom boblende og gylden ud af ovnen, og i ét lykkeligt øjeblik var alt godt. Så viste den hvide sauce sig at være grå, salt og umiskendeligt slikbutik. Tre personer lavede mad den eftermiddag, hver med præcis én ingrediens og præcis én station. En af dem smeltede noget sort i saucen.",
+        "ingredients": [
+          "Parmesan",
+          "Muskat",
+          "Lakrids"
+        ],
+        "stations": [
+          "Pastarulle",
+          "Kasserolle",
+          "Garderobe"
+        ],
+        "clues": [
+          "Paolo var ikke ved kasserollen, og det var den, der havde parmesanen, heller ikke.",
+          "Paolo havde ikke parmesanen og var ikke ved pastarullen.",
+          "Enten havde Thandi muskatten, eller også var Signe i garderoben – men ikke begge dele.",
+          "Den skyldige var ikke Thandi og var ikke ved pastarullen."
+        ],
+        "recipe": {
+          "name": "Søndagslasagne",
+          "blurb": "Fyldig, cremet og lagt i lag med omhu. Slikket bliver i glasset.",
+          "time": "1 t 20 min",
+          "serves": "6",
+          "ingredients": [
+            "500 g hakket oksekød",
+            "1 løg og 2 fed hvidløg, hakket",
+            "700 g tomatpassata",
+            "50 g smør og 50 g hvedemel",
+            "6 dl mælk og et nip muskat",
+            "9 lasagneplader",
+            "60 g revet parmesan"
+          ],
+          "steps": [
+            "Brun kødet med løg og hvidløg, tilsæt passataen, og lad det simre i 25 minutter.",
+            "Smelt smørret, rør melet i, og pisk mælken i, til saucen er tyk. Smag til med muskat.",
+            "Varm ovnen op til 190 °C.",
+            "Læg kødsauce, plader og hvid sauce i lag tre gange i et fad, og slut af med hvid sauce og parmesan.",
+            "Bag i 35 minutter, til lasagnen er gylden, og lad den hvile i 10 minutter, før den skæres."
+          ]
+        }
+      }
+    }
+  }
+]
